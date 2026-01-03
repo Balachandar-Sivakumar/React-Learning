@@ -1,0 +1,11 @@
+@keyframes blinkRed {
+  0% { border-color: red; }
+  50% { border-color: transparent; }
+  100% { border-color: red; }
+}
+
+.blink-red {
+  border-width: 2px;
+  border-color: red;
+  animation: blinkRed 0.3s ease-in-out infinite;
+}

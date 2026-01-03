@@ -1,0 +1,32 @@
+.todoHolder{
+    list-style: none;
+    box-shadow: 5px 5px 5px 5px black;
+}
+
+#root{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.show{
+    display: flex;
+
+}
+
+.profileImage{
+    border-radius: 50%;
+}
+
+.changeButton{
+    height: 50px;
+    width: 100px;
+    
+}
+
+.descriptionBtn{
+    display: block;
+}
+
+
